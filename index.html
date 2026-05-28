@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MoodWall Overlay</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <canvas id="scene"></canvas>
+
+    <main class="hud">
+      <section class="panel">
+        <h1>MoodWall Overlay</h1>
+        <p>Local mic-reactive ambient layer for your current desktop wallpaper.</p>
+        <div class="controls">
+          <button id="startBtn">Enable mic</button>
+          <button id="pauseBtn" disabled>Pause</button>
+          <label>
+            Intensity
+            <input id="intensity" type="range" min="0" max="100" value="65" />
+          </label>
+        </div>
+        <div class="stats">
+          <span>Level: <strong id="level">0.00</strong></span>
+          <span>Beat: <strong id="beat">off</strong></span>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
