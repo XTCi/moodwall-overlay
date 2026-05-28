@@ -12,18 +12,28 @@
     <main class="hud">
       <section class="panel">
         <h1>MoodWall Overlay</h1>
-        <p>Local mic-reactive ambient layer for your current desktop wallpaper.</p>
+        <p>让当前桌面壁纸拥有随音乐变化的渐变氛围。</p>
         <div class="controls">
-          <button id="startBtn">Enable mic</button>
-          <button id="pauseBtn" disabled>Pause</button>
+          <button id="startBtn">启用麦克风</button>
+          <button id="pauseBtn" disabled>暂停</button>
           <label>
-            Intensity
+            风格
+            <select id="mode">
+              <option value="auto">自动识别</option>
+              <option value="flow">极光漂移</option>
+              <option value="pulse">霓虹切片</option>
+              <option value="spark">棱镜星尘</option>
+              <option value="silk">流沙丝绸</option>
+            </select>
+          </label>
+          <label>
+            强度
             <input id="intensity" type="range" min="0" max="100" value="65" />
           </label>
         </div>
         <div class="stats">
-          <span>Level: <strong id="level">0.00</strong></span>
-          <span>Beat: <strong id="beat">off</strong></span>
+          <span>音量 <strong id="level">0.00</strong></span>
+          <span>状态 <strong id="mood">极光漂移</strong></span>
         </div>
       </section>
     </main>

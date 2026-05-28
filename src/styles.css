@@ -1,11 +1,11 @@
 :root {
   color-scheme: dark;
-  --bg: rgba(8, 10, 16, 0.42);
+  --bg: rgba(8, 10, 16, 0.34);
   --fg: #eef2ff;
   --muted: rgba(238, 242, 255, 0.72);
   --line: rgba(255, 255, 255, 0.12);
-  --accent: #8be9fd;
-  --accent-2: #b5a7ff;
+  --accent: #57f5c6;
+  --accent-2: #ff7ab6;
 }
 
 html, body {
@@ -40,7 +40,9 @@ body {
 
 .panel {
   width: min(360px, calc(100vw - 40px));
-  background: var(--bg);
+  background:
+    linear-gradient(135deg, rgba(87, 245, 198, 0.12), rgba(255, 122, 182, 0.08), rgba(255, 209, 102, 0.08)),
+    var(--bg);
   border: 1px solid var(--line);
   border-radius: 14px;
   padding: 16px;
@@ -74,6 +76,17 @@ button {
   padding: 10px 12px;
   font: inherit;
   cursor: pointer;
+}
+
+select {
+  width: 100%;
+  appearance: none;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--fg);
+  padding: 10px 12px;
+  font: inherit;
 }
 
 button:disabled {
