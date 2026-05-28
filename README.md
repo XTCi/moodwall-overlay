@@ -1,31 +1,73 @@
 # MoodWall Overlay
 
-Music-reactive ambient overlay for an existing desktop wallpaper.
+让你已经设置好的电脑壁纸“跟着音乐动起来”的本地氛围叠加工具。
 
-This first version is a lightweight local web prototype:
+MoodWall Overlay 的目标不是提供壁纸库，也不是替换系统壁纸，而是在当前桌面壁纸上方叠加一层轻量的音乐响应视觉效果，例如边缘光、粒子、波纹和呼吸感变化。
 
-- microphone-driven motion
-- edge glow
-- floating particles
-- ripple bursts
-- no wallpaper replacement
-- no network upload
+当前版本是一个轻量的本地网页原型，用来先验证视觉效果和音频响应体验。后续会封装成 Windows 桌面工具，实现透明窗口、鼠标穿透和贴近桌面层的 Overlay 效果。
 
-## Run
+## 当前能力
+
+- 使用麦克风采集环境声音或外放音乐
+- 在本地浏览器中分析音频强度
+- 根据音乐动态生成边缘呼吸光
+- 根据低频节奏生成柔和波纹
+- 根据音量变化生成漂浮粒子
+- 支持强度调节和暂停
+- 不替换系统壁纸
+- 不上传音频、图片或设置
+
+## 运行方式
+
+需要本机安装 Node.js。
 
 ```bash
 npm run dev
 ```
 
-Open the local URL printed in the terminal, allow microphone access, and use the on-screen controls.
+启动后打开终端输出的本地地址，通常是：
 
-## Privacy
+```text
+http://127.0.0.1:5173
+```
 
-Audio is analyzed locally in the browser. The prototype does not upload audio,
-images, or settings.
+进入页面后点击 `Enable mic`，允许麦克风权限，然后播放音乐或让环境中有声音，画面就会开始随音频变化。
 
-## Roadmap
+## 隐私说明
 
-- local browser prototype first
-- wrap into a desktop shell next
-- add Windows overlay and mouse passthrough after that
+当前原型只在本地浏览器中分析音频。项目不会上传音频、壁纸、图片或任何个人设置。
+
+## 当前限制
+
+这个版本还不是真正的 Windows 桌面透明 Overlay。它暂时运行在浏览器里，用来验证音乐驱动的视觉核心。
+
+真正的 Windows 桌面版本会在后续实现：
+
+- 透明全屏窗口
+- 鼠标穿透
+- 贴近桌面层显示
+- 托盘菜单
+- 开机启动
+- 更稳定的窗口层级控制
+
+## 路线图
+
+- 完成本地网页原型
+- 优化音频分析和节奏检测
+- 抽离视觉效果模块
+- 封装 Windows 桌面应用
+- 实现透明 Overlay 和鼠标穿透
+- 增加托盘控制和开机启动
+
+## 项目定位
+
+这个项目优先服务个人电脑上的情绪价值体验：
+
+- 听歌时让桌面更有氛围
+- 工作或发呆时让壁纸更有陪伴感
+- 保留用户原本设置好的壁纸
+- 尽量轻量、本地、可控
+
+## License
+
+MIT
