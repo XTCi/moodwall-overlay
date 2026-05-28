@@ -1,0 +1,19 @@
+scripts/dev.mjs
+  s_68c8e31a5175c2::t_63897d0aded932 1-28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "e194afa185e87bdc48a92edb4efe62c0ea18299d",
+  "prompts": {},
+  "sessions": {
+    "s_68c8e31a5175c2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019e6851-1e25-7f60-80c4-170d832a743c",
+        "model": "gpt-5.5"
+      },
+      "human_author": "xutianci <2378835994@qq.com>"
+    }
+  }
+}
